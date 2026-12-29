@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ADA",
+  "DND",
+  "ADA"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:amethyst_shard"
+  },
+  "D": {
+   "item": "minecraft:diamond"
+  },
+  "N": {
+   "item": "minecraft:nether_star"
+  }
+ },
+ "result": {
+  "id": "dondevilfruits:awakening_crystal",
+  "count": 1
+ }
+}

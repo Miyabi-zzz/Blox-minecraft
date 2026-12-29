@@ -1,0 +1,1198 @@
+{
+ "rocket": {
+  "passive": [
+   "nofall"
+  ],
+  "awaken": "zone 3 3 burn 3",
+  "skills": [
+   {
+    "name": "Đạn phản lực",
+    "ops": "bolt 24 6 none+nova@aim 2 3 none"
+   },
+   {
+    "name": "Luồng xung kích",
+    "ops": "cone 8 6 none+push 8 0"
+   },
+   {
+    "name": "Loạt đạn truy đuổi",
+    "ops": "chain 5 5 none"
+   },
+   {
+    "name": "Bổ nhào bộc phá",
+    "ops": "leap 1.1 6 14 burn"
+   },
+   {
+    "name": "Đẩy phản lực",
+    "ops": "dash 1.8 0"
+   }
+  ]
+ },
+ "spin": {
+  "passive": [
+   "nofall",
+   "jump 0"
+  ],
+  "awaken": "pull 7 2",
+  "skills": [
+   {
+    "name": "Tay xoáy",
+    "ops": "cone 4 6 none"
+   },
+   {
+    "name": "Lốc đẩy",
+    "ops": "push 9 4"
+   },
+   {
+    "name": "Thân lốc xoáy",
+    "ops": "aura 4 3 none 4"
+   },
+   {
+    "name": "Đại vòi rồng",
+    "ops": "zone 6 4 lift 6+pull 9 0"
+   },
+   {
+    "name": "Bay xoáy",
+    "ops": "glide 3"
+   }
+  ]
+ },
+ "blade": {
+  "passive": [
+   "resist 0"
+  ],
+  "awaken": "chain 3 6 wither",
+  "skills": [
+   {
+    "name": "Tay đao",
+    "ops": "cone 4 8 none"
+   },
+   {
+    "name": "Sóng chém",
+    "ops": "bolt 20 8 none+cone 6 3 none"
+   },
+   {
+    "name": "Vòng đao",
+    "ops": "aura 3 4 none 5"
+   },
+   {
+    "name": "Đại trảm",
+    "ops": "cone 10 18 wither"
+   },
+   {
+    "name": "Lướt đao",
+    "ops": "dash 2.0 6"
+   }
+  ]
+ },
+ "spring": {
+  "passive": [
+   "nofall",
+   "jump 2"
+  ],
+  "awaken": "nova 4 4 lift",
+  "skills": [
+   {
+    "name": "Quyền đàn hồi",
+    "ops": "bolt 8 7 none+push 4 0"
+   },
+   {
+    "name": "Bật nén",
+    "ops": "dash 2.2 8"
+   },
+   {
+    "name": "Nảy liên hoàn",
+    "ops": "chain 4 6 stun"
+   },
+   {
+    "name": "Giáng lò xo",
+    "ops": "leap 1.4 7 13 lift"
+   },
+   {
+    "name": "Siêu bật",
+    "ops": "leap 1.6 2 2 none"
+   }
+  ]
+ },
+ "bomb": {
+  "passive": [
+   "noexplosion"
+  ],
+  "awaken": "rain 4 4 5 burn",
+  "skills": [
+   {
+    "name": "Bom ném",
+    "ops": "nova@aim 3 7 burn"
+   },
+   {
+    "name": "Bẫy năng lượng",
+    "ops": "trap 3 10 none"
+   },
+   {
+    "name": "Chuỗi nổ",
+    "ops": "rain 3 6 5 none"
+   },
+   {
+    "name": "Đại bộc phá",
+    "ops": "nova 8 18 burn+push 8 0"
+   },
+   {
+    "name": "Phản lực nổ",
+    "ops": "nova 3 3 none+dash 2.0 0"
+   }
+  ]
+ },
+ "spike": {
+  "passive": [
+   "thorns"
+  ],
+  "awaken": "zone 4 3 slow 4",
+  "skills": [
+   {
+    "name": "Gai phóng",
+    "ops": "fan 3 4 none"
+   },
+   {
+    "name": "Hàng gai",
+    "ops": "cone 10 7 lift"
+   },
+   {
+    "name": "Giáp gai",
+    "ops": "shield 8 10+counter 10"
+   },
+   {
+    "name": "Rừng gai",
+    "ops": "zone 6 4 slow 7"
+   },
+   {
+    "name": "Cầu gai",
+    "ops": "dash 1.5 7+shield 4 3"
+   }
+  ]
+ },
+ "diamond": {
+  "passive": [
+   "resist 1"
+  ],
+  "awaken": "fan 7 5 none",
+  "skills": [
+   {
+    "name": "Quyền tinh thể",
+    "ops": "cone 3.5 9 stun"
+   },
+   {
+    "name": "Mảnh tinh thể",
+    "ops": "fan 5 4 glow"
+   },
+   {
+    "name": "Giáp tinh thể",
+    "ops": "shield 12 15+buff resist 1 8"
+   },
+   {
+    "name": "Cột tinh thể",
+    "ops": "rain 5 8 8 lift"
+   },
+   {
+    "name": "Thân cường hóa",
+    "ops": "dash 1.6 8+shield 4 3"
+   }
+  ]
+ },
+ "rubber": {
+  "passive": [
+   "nolightning",
+   "nofall"
+  ],
+  "awaken": "chain 4 5 stun",
+  "skills": [
+   {
+    "name": "Tay dài",
+    "ops": "bolt 14 7 none"
+   },
+   {
+    "name": "Liên hoàn quyền",
+    "ops": "cone 5 3 none+cone 5 3 none+cone 5 4 stun"
+   },
+   {
+    "name": "Thân phản đòn",
+    "ops": "counter 6+shield 6 6"
+   },
+   {
+    "name": "Cự quyền",
+    "ops": "bolt 18 12 stun+nova@aim 4 8 none"
+   },
+   {
+    "name": "Đu tay",
+    "ops": "dash 1.9 0"
+   }
+  ]
+ },
+ "ghost": {
+  "passive": [
+   "revive"
+  ],
+  "awaken": "turret 6 3",
+  "skills": [
+   {
+    "name": "Đạn linh thể",
+    "ops": "bolt 22 6 slow"
+   },
+   {
+    "name": "Phân hồn",
+    "ops": "turret 8 3"
+   },
+   {
+    "name": "Bán hư ảo",
+    "ops": "buff invis 0 8+buff speed 1 8"
+   },
+   {
+    "name": "Đàn oan hồn",
+    "ops": "chain 8 6 wither"
+   },
+   {
+    "name": "Lơ lửng",
+    "ops": "glide 5"
+   }
+  ]
+ },
+ "quake": {
+  "passive": [
+   "strength 0"
+  ],
+  "awaken": "zone 6 3 stun 3",
+  "skills": [
+   {
+    "name": "Đấm nứt không",
+    "ops": "cone 6 9 weak"
+   },
+   {
+    "name": "Sóng địa chấn",
+    "ops": "nova 6 7 lift"
+   },
+   {
+    "name": "Chấn hình nón",
+    "ops": "cone 12 10 slow"
+   },
+   {
+    "name": "Đại địa chấn",
+    "ops": "zone 12 4 stun 5"
+   },
+   {
+    "name": "Phản chấn",
+    "ops": "nova 3 2 none+dash 1.9 0"
+   }
+  ]
+ },
+ "love": {
+  "passive": [
+   "regen"
+  ],
+  "awaken": "heal 6 8",
+  "skills": [
+   {
+    "name": "Tia cảm xúc",
+    "ops": "bolt 20 6 glow"
+   },
+   {
+    "name": "Mê hoặc",
+    "ops": "cone 9 2 slow"
+   },
+   {
+    "name": "Vùng bối rối",
+    "ops": "zone 6 1 blind 7+zone 6 1 weak 7"
+   },
+   {
+    "name": "Trường yêu thương",
+    "ops": "heal 8 10+buff strength 0 12"
+   },
+   {
+    "name": "Đôi cánh",
+    "ops": "glide 5"
+   }
+  ]
+ },
+ "creation": {
+  "passive": [
+   "resist 0"
+  ],
+  "awaken": "turret 8 4",
+  "skills": [
+   {
+    "name": "Khí giới tạm",
+    "ops": "buff strength 1 12+cone 4 5 none"
+   },
+   {
+    "name": "Kết giới",
+    "ops": "aura 3 1 none 6+shield 8 8"
+   },
+   {
+    "name": "Tháp năng lượng",
+    "ops": "turret 12 4"
+   },
+   {
+    "name": "Pháo đài",
+    "ops": "zone 7 2 slow 12+shield 10 12+turret 12 3"
+   },
+   {
+    "name": "Bậc không trung",
+    "ops": "leap 1.2 1 1 none+buff slowfall 0 5"
+   }
+  ]
+ },
+ "spider": {
+  "passive": [
+   "climb",
+   "nofall"
+  ],
+  "awaken": "zone 4 2 slow 5",
+  "skills": [
+   {
+    "name": "Bắn tơ",
+    "ops": "bolt 20 5 slow"
+   },
+   {
+    "name": "Trói tơ",
+    "ops": "bolt 16 4 stun+pull 6 0"
+   },
+   {
+    "name": "Lưới tơ",
+    "ops": "zone 5 3 slow 6"
+   },
+   {
+    "name": "Vạn tơ",
+    "ops": "fan 9 6 slow"
+   },
+   {
+    "name": "Đu tơ",
+    "ops": "blink 16"
+   }
+  ]
+ },
+ "sound": {
+  "passive": [
+   "speed 0"
+  ],
+  "awaken": "nova 5 5 weak",
+  "skills": [
+   {
+    "name": "Sóng âm",
+    "ops": "bolt 24 6 none+cone 5 2 none"
+   },
+   {
+    "name": "Âm bạo",
+    "ops": "nova@aim 4 9 blind"
+   },
+   {
+    "name": "Cộng hưởng",
+    "ops": "buff strength 1 10+buff speed 1 10"
+   },
+   {
+    "name": "Trường âm",
+    "ops": "aura 8 4 weak 6"
+   },
+   {
+    "name": "Lướt âm",
+    "ops": "dash 2.1 3"
+   }
+  ]
+ },
+ "portal": {
+  "passive": [
+   "resist 0"
+  ],
+  "awaken": "blink 12+nova 4 5 none",
+  "skills": [
+   {
+    "name": "Cổng tập kích",
+    "ops": "blink 10+cone 4 8 none"
+   },
+   {
+    "name": "Dịch chuyển",
+    "ops": "blink 28"
+   },
+   {
+    "name": "Cổng đôi",
+    "ops": "pull@aim 6 2+blink 16"
+   },
+   {
+    "name": "Không gian méo",
+    "ops": "zone 7 5 lift 6+pull 9 0"
+   },
+   {
+    "name": "Nhảy cổng",
+    "ops": "blink 18"
+   }
+  ]
+ },
+ "pain": {
+  "passive": [
+   "resist 0",
+   "thorns"
+  ],
+  "awaken": "nova 6 7 none",
+  "skills": [
+   {
+    "name": "Cầu áp lực",
+    "ops": "bolt 22 8 none"
+   },
+   {
+    "name": "Chưởng đẩy",
+    "ops": "push 8 5"
+   },
+   {
+    "name": "Hấp thụ",
+    "ops": "counter 8+shield 10 8"
+   },
+   {
+    "name": "Giải phóng tích tụ",
+    "ops": "nova 10 20 none+push 10 0"
+   },
+   {
+    "name": "Phản áp",
+    "ops": "dash 2.0 0"
+   }
+  ]
+ },
+ "gravity": {
+  "passive": [
+   "nofall"
+  ],
+  "awaken": "pull 10 4",
+  "skills": [
+   {
+    "name": "Trọng áp",
+    "ops": "bolt 20 7 stun"
+   },
+   {
+    "name": "Vùng nặng",
+    "ops": "zone 6 2 slow 7"
+   },
+   {
+    "name": "Nâng vật",
+    "ops": "nova 6 5 lift"
+   },
+   {
+    "name": "Gọi thiên thạch",
+    "ops": "rain 6 7 10 burn+pull@aim 8 0"
+   },
+   {
+    "name": "Phản trọng",
+    "ops": "buff levitate 1 2+buff slowfall 0 7"
+   }
+  ]
+ },
+ "shadow": {
+  "passive": [
+   "night",
+   "nightvision"
+  ],
+  "awaken": "turret 8 4",
+  "skills": [
+   {
+    "name": "Dao bóng",
+    "ops": "fan 3 5 blind"
+   },
+   {
+    "name": "Sinh vật bóng",
+    "ops": "turret 10 4"
+   },
+   {
+    "name": "Vùng tối",
+    "ops": "zone 6 3 blind 7"
+   },
+   {
+    "name": "Bão bóng",
+    "ops": "aura 9 5 wither 7"
+   },
+   {
+    "name": "Hóa bóng",
+    "ops": "blink 14+buff invis 0 3"
+   }
+  ]
+ },
+ "venom": {
+  "passive": [
+   "poisonimmune"
+  ],
+  "awaken": "zone 5 3 poison 5",
+  "skills": [
+   {
+    "name": "Phun độc",
+    "ops": "bolt 20 5 poison"
+   },
+   {
+    "name": "Vũng độc",
+    "ops": "zone 4 3 poison 8"
+   },
+   {
+    "name": "Mây độc",
+    "ops": "cone 9 4 poison+zone 4 2 weak 5"
+   },
+   {
+    "name": "Độc thể khổng lồ",
+    "ops": "turret 12 5+aura 5 3 poison 8"
+   },
+   {
+    "name": "Dòng độc",
+    "ops": "dash 1.7 4+aura 2 2 poison 3"
+   }
+  ]
+ },
+ "spirit": {
+  "passive": [
+   "regen"
+  ],
+  "awaken": "heal 4 8",
+  "skills": [
+   {
+    "name": "Linh công",
+    "ops": "chain 2 5 none"
+   },
+   {
+    "name": "Linh hộ",
+    "ops": "turret 8 2+heal 4 6"
+   },
+   {
+    "name": "Hồn bạo",
+    "ops": "nova 6 9 wither"
+   },
+   {
+    "name": "Hợp linh",
+    "ops": "turret 12 6+buff resist 1 12"
+   },
+   {
+    "name": "Linh phi",
+    "ops": "glide 4+buff speed 1 4"
+   }
+  ]
+ },
+ "magnet": {
+  "passive": [
+   "resist 0"
+  ],
+  "awaken": "chain 6 4 stun",
+  "skills": [
+   {
+    "name": "Mảnh sắt",
+    "ops": "fan 4 5 none"
+   },
+   {
+    "name": "Lực hút",
+    "ops": "pull 14 4"
+   },
+   {
+    "name": "Giáp từ",
+    "ops": "shield 10 12+push 4 2"
+   },
+   {
+    "name": "Cự thể kim loại",
+    "ops": "turret 12 7+shield 12 12"
+   },
+   {
+    "name": "Đẩy từ",
+    "ops": "dash 2.1 4"
+   }
+  ]
+ },
+ "control": {
+  "passive": [
+   "resist 0",
+   "strength 0"
+  ],
+  "awaken": "turret 6 4",
+  "skills": [
+   {
+    "name": "Lập miền",
+    "ops": "zone 8 2 glow 10"
+   },
+   {
+    "name": "Hoán vị",
+    "ops": "pull@aim 4 2+blink 12"
+   },
+   {
+    "name": "Khiển năng",
+    "ops": "turret 8 4+turret 8 4"
+   },
+   {
+    "name": "Phẫu miền",
+    "ops": "chain 10 9 weak"
+   },
+   {
+    "name": "Chuyển điểm",
+    "ops": "blink 24"
+   }
+  ]
+ },
+ "smoke": {
+  "passive": [
+   "dodge"
+  ],
+  "awaken": "zone 5 2 blind 4",
+  "skills": [
+   {
+    "name": "Khói nén",
+    "ops": "bolt 18 5 blind"
+   },
+   {
+    "name": "Màn khói",
+    "ops": "zone 6 1 blind 8+buff invis 0 5"
+   },
+   {
+    "name": "Lốc khói",
+    "ops": "pull@aim 6 2+zone 4 2 slow 4"
+   },
+   {
+    "name": "Bão khói",
+    "ops": "aura 9 3 blind 9"
+   },
+   {
+    "name": "Hóa khói",
+    "ops": "glide 4+buff invis 0 4"
+   }
+  ]
+ },
+ "flame": {
+  "passive": [
+   "fireres"
+  ],
+  "awaken": "zone 5 4 burn 6",
+  "skills": [
+   {
+    "name": "Cầu lửa",
+    "ops": "bolt 22 7 burn+nova@aim 2 3 burn"
+   },
+   {
+    "name": "Xoáy lửa",
+    "ops": "aura 4 4 burn 4"
+   },
+   {
+    "name": "Quạt lửa",
+    "ops": "cone 10 8 burn"
+   },
+   {
+    "name": "Thiên thạch lửa",
+    "ops": "rain 6 8 9 burn"
+   },
+   {
+    "name": "Phản lực lửa",
+    "ops": "glide 4+aura 2 2 burn 4"
+   }
+  ]
+ },
+ "ice": {
+  "passive": [
+   "nofreeze",
+   "resist 0"
+  ],
+  "awaken": "zone 7 2 freeze 4",
+  "skills": [
+   {
+    "name": "Tên băng",
+    "ops": "bolt 24 6 slow"
+   },
+   {
+    "name": "Đóng băng",
+    "ops": "bolt 14 4 freeze+nova@aim 2 2 freeze"
+   },
+   {
+    "name": "Hàng cột băng",
+    "ops": "cone 11 8 freeze"
+   },
+   {
+    "name": "Bão tuyết",
+    "ops": "aura 10 4 slow 10"
+   },
+   {
+    "name": "Lướt băng",
+    "ops": "dash 2.0 0+buff speed 2 6"
+   }
+  ]
+ },
+ "sand": {
+  "passive": [
+   "resist 0"
+  ],
+  "awaken": "pull 8 3",
+  "skills": [
+   {
+    "name": "Luồng cát",
+    "ops": "cone 9 6 blind"
+   },
+   {
+    "name": "Cát lún",
+    "ops": "zone 4 2 stun 6+pull@aim 5 0"
+   },
+   {
+    "name": "Lốc cát",
+    "ops": "zone 5 4 lift 5"
+   },
+   {
+    "name": "Bão cát",
+    "ops": "aura 9 4 blind 9"
+   },
+   {
+    "name": "Hóa cát",
+    "ops": "dash 1.6 3+buff invis 0 3"
+   }
+  ]
+ },
+ "dark": {
+  "passive": [
+   "night",
+   "resist 0"
+  ],
+  "awaken": "pull 9 3",
+  "skills": [
+   {
+    "name": "Cầu hắc ám",
+    "ops": "bolt 18 8 wither"
+   },
+   {
+    "name": "Vùng hút",
+    "ops": "pull@aim 7 3+zone 5 2 slow 3"
+   },
+   {
+    "name": "Xúc tu",
+    "ops": "chain 4 6 stun"
+   },
+   {
+    "name": "Hố đen",
+    "ops": "zone 8 6 wither 7+pull@aim 12 0"
+   },
+   {
+    "name": "Lướt tối",
+    "ops": "blink 14"
+   }
+  ]
+ },
+ "light": {
+  "passive": [
+   "speed 1"
+  ],
+  "awaken": "rain 4 5 5 glow",
+  "skills": [
+   {
+    "name": "Tia sáng",
+    "ops": "bolt 32 7 glow"
+   },
+   {
+    "name": "Kiếm quang",
+    "ops": "cone 5 10 glow"
+   },
+   {
+    "name": "Mưa quang",
+    "ops": "rain 4 9 5 none"
+   },
+   {
+    "name": "Quang bạo",
+    "ops": "nova@aim 8 17 blind"
+   },
+   {
+    "name": "Tốc quang",
+    "ops": "blink 30"
+   }
+  ]
+ },
+ "magma": {
+  "passive": [
+   "fireres"
+  ],
+  "awaken": "zone 4 4 burn 8",
+  "skills": [
+   {
+    "name": "Đạn dung nham",
+    "ops": "bolt 18 9 burn"
+   },
+   {
+    "name": "Vũng magma",
+    "ops": "zone 4 4 burn 7"
+   },
+   {
+    "name": "Cột magma",
+    "ops": "rain 2 3 11 lift"
+   },
+   {
+    "name": "Phun trào",
+    "ops": "nova 7 12 burn+rain 8 10 8 burn"
+   },
+   {
+    "name": "Trượt dung nham",
+    "ops": "dash 1.5 6+buff fireres 0 10"
+   }
+  ]
+ },
+ "lightning": {
+  "passive": [
+   "speed 1",
+   "nolightning"
+  ],
+  "awaken": "chain 6 6 stun",
+  "skills": [
+   {
+    "name": "Tia điện",
+    "ops": "bolt 26 7 stun"
+   },
+   {
+    "name": "Chuỗi sét",
+    "ops": "chain 5 6 none"
+   },
+   {
+    "name": "Cột sét",
+    "ops": "rain 1 3 10 stun"
+   },
+   {
+    "name": "Giông bão",
+    "ops": "rain 10 14 8 stun"
+   },
+   {
+    "name": "Lôi bộ",
+    "ops": "blink 20+nova 3 4 stun"
+   }
+  ]
+ },
+ "blizzard": {
+  "passive": [
+   "nofreeze"
+  ],
+  "awaken": "zone 6 3 freeze 4",
+  "skills": [
+   {
+    "name": "Gió buốt",
+    "ops": "cone 9 6 slow"
+   },
+   {
+    "name": "Lốc tuyết",
+    "ops": "pull@aim 5 2+zone 4 3 slow 4"
+   },
+   {
+    "name": "Vùng đông",
+    "ops": "zone 6 2 freeze 6"
+   },
+   {
+    "name": "Bão kéo dài",
+    "ops": "zone 11 3 slow 14+aura 6 2 freeze 14"
+   },
+   {
+    "name": "Cưỡi gió",
+    "ops": "glide 5"
+   }
+  ]
+ },
+ "dough": {
+  "passive": [
+   "dodge",
+   "resist 0"
+  ],
+  "awaken": "chain 3 6 slow",
+  "skills": [
+   {
+    "name": "Quyền bột",
+    "ops": "bolt 12 8 slow"
+   },
+   {
+    "name": "Trói bột",
+    "ops": "bolt 16 4 stun+zone 2 2 slow 4"
+   },
+   {
+    "name": "Bách thủ",
+    "ops": "fan 7 5 none"
+   },
+   {
+    "name": "Liên hoàn cự kích",
+    "ops": "rain 5 12 7 stun"
+   },
+   {
+    "name": "Cầu bột lăn",
+    "ops": "dash 1.5 7+buff resist 1 4"
+   }
+  ]
+ },
+ "gas": {
+  "passive": [
+   "poisonimmune"
+  ],
+  "awaken": "nova 5 6 poison",
+  "skills": [
+   {
+    "name": "Khí nén",
+    "ops": "cone 7 6 none+push 7 0"
+   },
+   {
+    "name": "Khí suy yếu",
+    "ops": "zone 5 1 weak 8"
+   },
+   {
+    "name": "Nén nổ",
+    "ops": "trap 4 11 lift+nova@aim 4 6 none"
+   },
+   {
+    "name": "Cự khí",
+    "ops": "turret 12 4+aura 6 3 poison 10"
+   },
+   {
+    "name": "Khí phi",
+    "ops": "glide 4"
+   }
+  ]
+ },
+ "eagle": {
+  "passive": [
+   "nofall",
+   "speed 0",
+   "nightvision"
+  ],
+  "awaken": "fan 7 4 none",
+  "skills": [
+   {
+    "name": "Móng vuốt",
+    "ops": "cone 4 7 wither"
+   },
+   {
+    "name": "Lông vũ",
+    "ops": "fan 5 4 glow"
+   },
+   {
+    "name": "Cuồng phong",
+    "ops": "push 12 5+cone 12 3 none"
+   },
+   {
+    "name": "Ưng thần",
+    "ops": "buff strength 1 20+buff speed 1 20+glide 6"
+   },
+   {
+    "name": "Bổ nhào",
+    "ops": "glide 3+dash 2.2 8"
+   }
+  ]
+ },
+ "buddha": {
+  "passive": [
+   "resist 1"
+  ],
+  "awaken": "nova 6 6 stun",
+  "skills": [
+   {
+    "name": "Kim quyền",
+    "ops": "cone 6 9 none"
+   },
+   {
+    "name": "Kim chấn",
+    "ops": "nova 7 8 lift"
+   },
+   {
+    "name": "Kim trường",
+    "ops": "shield 12 12+push 5 0"
+   },
+   {
+    "name": "Cự nhân (cường hóa)",
+    "ops": "buff resist 2 30+buff strength 2 30+shield 20 30"
+   },
+   {
+    "name": "Xung kích",
+    "ops": "dash 1.8 9"
+   }
+  ]
+ },
+ "phoenix": {
+  "passive": [
+   "regen",
+   "fireres"
+  ],
+  "awaken": "heal 6 10",
+  "skills": [
+   {
+    "name": "Thánh hỏa",
+    "ops": "bolt 24 7 burn+heal 1 0"
+   },
+   {
+    "name": "Tái sinh",
+    "ops": "heal 10 10"
+   },
+   {
+    "name": "Vòng lửa",
+    "ops": "aura 4 3 burn 8+shield 6 8"
+   },
+   {
+    "name": "Phượng hỏa (cường hóa)",
+    "ops": "buff regen 2 20+buff strength 1 20+nova 7 10 burn+glide 6"
+   },
+   {
+    "name": "Hỏa dực",
+    "ops": "glide 5+aura 3 2 burn 5"
+   }
+  ]
+ },
+ "mammoth": {
+  "passive": [
+   "resist 1"
+  ],
+  "awaken": "nova 7 7 slow",
+  "skills": [
+   {
+    "name": "Ngà húc",
+    "ops": "cone 5 9 lift"
+   },
+   {
+    "name": "Giẫm đất",
+    "ops": "nova 6 9 slow"
+   },
+   {
+    "name": "Húc thẳng",
+    "ops": "dash 1.8 12+shield 4 3"
+   },
+   {
+    "name": "Mammoth (cường hóa)",
+    "ops": "buff resist 1 30+buff strength 2 30+shield 16 30+nova 8 8 lift"
+   },
+   {
+    "name": "Chạy nước rút",
+    "ops": "dash 2.2 6"
+   }
+  ]
+ },
+ "trex": {
+  "passive": [
+   "strength 0",
+   "regen"
+  ],
+  "awaken": "nova 8 4 weak",
+  "skills": [
+   {
+    "name": "Vuốt",
+    "ops": "cone 4 8 none"
+   },
+   {
+    "name": "Cắn xé",
+    "ops": "cone 3 13 wither"
+   },
+   {
+    "name": "Gầm",
+    "ops": "nova 8 4 weak+push 8 0"
+   },
+   {
+    "name": "Bạo chúa (cường hóa)",
+    "ops": "buff strength 3 25+buff speed 1 25+heal 8 0"
+   },
+   {
+    "name": "Vồ mồi",
+    "ops": "leap 1.1 4 10 stun"
+   }
+  ]
+ },
+ "tiger": {
+  "passive": [
+   "speed 1",
+   "strength 0"
+  ],
+  "awaken": "chain 4 5 wither",
+  "skills": [
+   {
+    "name": "Hổ trảo",
+    "ops": "cone 4 7 wither"
+   },
+   {
+    "name": "Liên trảo",
+    "ops": "cone 4 3 none+chain 3 4 none+cone 4 4 none"
+   },
+   {
+    "name": "Hổ vồ",
+    "ops": "leap 0.9 3 10 lift"
+   },
+   {
+    "name": "Mãnh hổ (cường hóa)",
+    "ops": "buff strength 2 25+buff speed 3 25+buff jump 1 25"
+   },
+   {
+    "name": "Hổ chạy",
+    "ops": "dash 2.3 4+buff speed 2 5"
+   }
+  ]
+ },
+ "yeti": {
+  "passive": [
+   "nofreeze",
+   "resist 0"
+  ],
+  "awaken": "zone 6 3 freeze 4",
+  "skills": [
+   {
+    "name": "Băng quyền",
+    "ops": "cone 4 8 freeze"
+   },
+   {
+    "name": "Ném đá băng",
+    "ops": "bolt 20 9 slow+nova@aim 3 5 slow"
+   },
+   {
+    "name": "Chấn tuyết",
+    "ops": "nova 7 7 freeze"
+   },
+   {
+    "name": "Tuyết nhân (cường hóa)",
+    "ops": "buff resist 1 25+buff strength 2 25+aura 5 2 slow 20"
+   },
+   {
+    "name": "Nhảy xa",
+    "ops": "leap 1.3 6 9 slow"
+   }
+  ]
+ },
+ "kitsune": {
+  "passive": [
+   "speed 1",
+   "dodge"
+  ],
+  "awaken": "turret 8 4",
+  "skills": [
+   {
+    "name": "Hồ hỏa",
+    "ops": "fan 3 5 burn"
+   },
+   {
+    "name": "Xuyên ảnh",
+    "ops": "dash 2.4 9"
+   },
+   {
+    "name": "Đuôi linh",
+    "ops": "turret 10 3+turret 10 3+turret 10 3"
+   },
+   {
+    "name": "Cửu vĩ (cường hóa)",
+    "ops": "buff speed 3 25+buff strength 1 25+aura 6 3 burn 12"
+   },
+   {
+    "name": "Linh tốc",
+    "ops": "blink 16+buff speed 2 4"
+   }
+  ]
+ },
+ "dragon": {
+  "passive": [
+   "resist 1",
+   "fireres",
+   "nofall"
+  ],
+  "awaken": "rain 6 10 8 burn",
+  "skills": [
+   {
+    "name": "Long tức",
+    "ops": "cone 12 9 burn"
+   },
+   {
+    "name": "Long trảo",
+    "ops": "cone 5 12 wither"
+   },
+   {
+    "name": "Long hống",
+    "ops": "nova 10 8 weak+push 10 0"
+   },
+   {
+    "name": "Long hóa (cường hóa)",
+    "ops": "buff resist 2 30+buff strength 2 30+shield 20 30+glide 8"
+   },
+   {
+    "name": "Long phi",
+    "ops": "glide 7+buff slowfall 0 10"
+   }
+  ]
+ }
+}
